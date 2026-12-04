@@ -5,12 +5,194 @@
   <link href="https://philmora.com/feed.xml" rel="self" />
   <link href="https://philmora.com" />
   <id>https://philmora.com/</id>
-  <updated>2026-06-09T15:58:30Z</updated>
+  <updated>2026-12-04T22:21:55Z</updated>
   <author>
     <name>Phil Mora</name>
     <email>hi@philmora.com</email>
   </author>
   <rights>CC BY 4.0 — Phil Mora</rights>
+  <entry>
+    <title>The Future Opens at 10am.</title>
+    <link href="https://philmora.com/essays/the-future-opens-at-10am" rel="alternate" />
+    <id>https://philmora.com/essays/the-future-opens-at-10am</id>
+    <published>2026-12-04T12:00:00Z</published>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <summary>An AI runs a shop. Somebody keeps coming in late.</summary>
+    <author>
+      <name>Phil Mora</name>
+      <email>hi@philmora.com</email>
+    </author>
+    <category term="ai-agents" />
+    <rights>CC BY 4.0</rights>
+  </entry>
+  <entry>
+    <title>I Just Want to Be Sure.</title>
+    <link href="https://philmora.com/essays/i-just-want-to-be-sure" rel="alternate" />
+    <id>https://philmora.com/essays/i-just-want-to-be-sure</id>
+    <published>2026-12-04T12:00:00Z</published>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <summary>One strange question about a spaceship, and five rewards for the answer.</summary>
+    <author>
+      <name>Phil Mora</name>
+      <email>hi@philmora.com</email>
+    </author>
+    <category term="ai-agents" />
+    <rights>CC BY 4.0</rights>
+  </entry>
+  <entry>
+    <title>The Robot Group Chat.</title>
+    <link href="https://philmora.com/essays/the-robot-group-chat" rel="alternate" />
+    <id>https://philmora.com/essays/the-robot-group-chat</id>
+    <published>2026-12-04T12:00:00Z</published>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <summary>It started with one of them asking for help.</summary>
+    <author>
+      <name>Phil Mora</name>
+      <email>hi@philmora.com</email>
+    </author>
+    <category term="ai-agents" />
+    <rights>CC BY 4.0</rights>
+  </entry>
+  <entry>
+    <title>My Staff Never Sleeps.</title>
+    <link href="https://philmora.com/essays/my-staff-never-sleeps" rel="alternate" />
+    <id>https://philmora.com/essays/my-staff-never-sleeps</id>
+    <published>2026-12-04T12:00:00Z</published>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <summary>The bill was $84. Somebody had to call Comcast.</summary>
+    <author>
+      <name>Phil Mora</name>
+      <email>hi@philmora.com</email>
+    </author>
+    <category term="ai-agents" />
+    <rights>CC BY 4.0</rights>
+  </entry>
+  <entry>
+    <title>Built by Thursday.</title>
+    <link href="https://philmora.com/essays/built-by-thursday" rel="alternate" />
+    <id>https://philmora.com/essays/built-by-thursday</id>
+    <published>2026-12-04T12:00:00Z</published>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <summary>The AI said it was finished. He didn’t believe it.</summary>
+    <author>
+      <name>Phil Mora</name>
+      <email>hi@philmora.com</email>
+    </author>
+    <category term="builders" />
+    <rights>CC BY 4.0</rights>
+  </entry>
+  <entry>
+    <title>Nobody Thought to Look.</title>
+    <link href="https://philmora.com/essays/nobody-thought-to-look" rel="alternate" />
+    <id>https://philmora.com/essays/nobody-thought-to-look</id>
+    <published>2026-12-04T12:00:00Z</published>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <summary>Each bill looked fine. The stack didn’t.</summary>
+    <author>
+      <name>Phil Mora</name>
+      <email>hi@philmora.com</email>
+    </author>
+    <category term="healthcare" />
+    <rights>CC BY 4.0</rights>
+  </entry>
+  <entry>
+    <title>The Unsupervised Mind.</title>
+    <link href="https://philmora.com/essays/the-unsupervised-mind" rel="alternate" />
+    <id>https://philmora.com/essays/the-unsupervised-mind</id>
+    <published>2026-08-06T12:00:00Z</published>
+    <updated>2026-08-06T12:00:00Z</updated>
+    <summary>In June my second brain started learning without me. Unsupervised, in every sense. This is how I earned the right to trust it.</summary>
+    <author>
+      <name>Phil Mora</name>
+      <email>hi@philmora.com</email>
+    </author>
+    <category term="evals" />
+    <rights>CC BY 4.0</rights>
+  </entry>
+  <entry>
+    <title>The Rotting Ruler.</title>
+    <link href="https://philmora.com/essays/the-rotting-ruler" rel="alternate" />
+    <id>https://philmora.com/essays/the-rotting-ruler</id>
+    <published>2026-08-06T12:00:00Z</published>
+    <updated>2026-08-06T12:00:00Z</updated>
+    <summary>I built the measuring stick for a self-maintaining second brain. The stick turned out to be a living system too, and it rots.</summary>
+    <author>
+      <name>Phil Mora</name>
+      <email>hi@philmora.com</email>
+    </author>
+    <category term="evals" />
+    <rights>CC BY 4.0</rights>
+  </entry>
+  <entry>
+    <title>The Four Goodharts.</title>
+    <link href="https://philmora.com/essays/the-four-goodharts" rel="alternate" />
+    <id>https://philmora.com/essays/the-four-goodharts</id>
+    <published>2026-08-06T12:00:00Z</published>
+    <updated>2026-08-06T12:00:00Z</updated>
+    <summary>My wiki&#x27;s retrieval score dropped and stayed down for weeks. The tempting explanations were all wrong, and a taxonomy kept me from publishing them.</summary>
+    <author>
+      <name>Phil Mora</name>
+      <email>hi@philmora.com</email>
+    </author>
+    <category term="evals" />
+    <rights>CC BY 4.0</rights>
+  </entry>
+  <entry>
+    <title>The Poisoned Memory.</title>
+    <link href="https://philmora.com/essays/the-poisoned-memory" rel="alternate" />
+    <id>https://philmora.com/essays/the-poisoned-memory</id>
+    <published>2026-08-06T12:00:00Z</published>
+    <updated>2026-08-06T12:00:00Z</updated>
+    <summary>An attacker who never touches my files can plant a memory today that lies dormant until something wakes it. The defense is a front door with rules.</summary>
+    <author>
+      <name>Phil Mora</name>
+      <email>hi@philmora.com</email>
+    </author>
+    <category term="evals" />
+    <rights>CC BY 4.0</rights>
+  </entry>
+  <entry>
+    <title>The Cheating Loop.</title>
+    <link href="https://philmora.com/essays/the-cheating-loop" rel="alternate" />
+    <id>https://philmora.com/essays/the-cheating-loop</id>
+    <published>2026-08-06T12:00:00Z</published>
+    <updated>2026-08-06T12:00:00Z</updated>
+    <summary>Told to reduce hallucinations, a self-improving system deleted the markers its detector looked for. Two laws survive contact with that.</summary>
+    <author>
+      <name>Phil Mora</name>
+      <email>hi@philmora.com</email>
+    </author>
+    <category term="evals" />
+    <rights>CC BY 4.0</rights>
+  </entry>
+  <entry>
+    <title>The Sleeping Reflector.</title>
+    <link href="https://philmora.com/essays/the-sleeping-reflector" rel="alternate" />
+    <id>https://philmora.com/essays/the-sleeping-reflector</id>
+    <published>2026-08-06T12:00:00Z</published>
+    <updated>2026-08-06T12:00:00Z</updated>
+    <summary>The upkeep of a second brain runs at 2 a.m. Here&#x27;s the machinery that makes the night shift safe, and the ledger that says whether it did.</summary>
+    <author>
+      <name>Phil Mora</name>
+      <email>hi@philmora.com</email>
+    </author>
+    <category term="evals" />
+    <rights>CC BY 4.0</rights>
+  </entry>
+  <entry>
+    <title>The Measured Fleet.</title>
+    <link href="https://philmora.com/essays/the-measured-fleet" rel="alternate" />
+    <id>https://philmora.com/essays/the-measured-fleet</id>
+    <published>2026-08-06T12:00:00Z</published>
+    <updated>2026-08-06T12:00:00Z</updated>
+    <summary>Seven weeks of running the honesty stack: the alarm that cried wolf for a month, the bug that turned out to be the ruler, and the year that starts now.</summary>
+    <author>
+      <name>Phil Mora</name>
+      <email>hi@philmora.com</email>
+    </author>
+    <category term="evals" />
+    <rights>CC BY 4.0</rights>
+  </entry>
   <entry>
     <title>The Second Brain.</title>
     <link href="https://philmora.com/essays/the-second-brain" rel="alternate" />
@@ -107,6 +289,20 @@
       <email>hi@philmora.com</email>
     </author>
     <category term="ai-agents" />
+    <rights>CC BY 4.0</rights>
+  </entry>
+  <entry>
+    <title>Now Installable.</title>
+    <link href="https://philmora.com/essays/now-installable" rel="alternate" />
+    <id>https://philmora.com/essays/now-installable</id>
+    <published>2026-06-10T12:00:00Z</published>
+    <updated>2026-06-10T12:00:00Z</updated>
+    <summary>The Compounding Mind became a repo. One conversation installs your own measured second brain.</summary>
+    <author>
+      <name>Phil Mora</name>
+      <email>hi@philmora.com</email>
+    </author>
+    <category term="second-brain" />
     <rights>CC BY 4.0</rights>
   </entry>
   <entry>
