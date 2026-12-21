@@ -3,12 +3,12 @@ slug: the-future-opens-at-10am
 title: "The Future <em>Opens at 10am.</em>"
 title_plain: "The Future Opens at 10am."
 dek: "An AI runs a shop. Somebody keeps coming in late."
-date: 2026-12-04
+date: 2026-08-20
 reading_time: 4
 hero_image: https://cdn.jsdelivr.net/gh/philmora/essays@main/images/heroes/the-future-opens-at-10am.jpg
 tags: [ai-agents, work, taste]
 published: true
-order: 29
+order: 24
 ---
 
 On Sunday, June 14, a little shop on Union Street in San Francisco was supposed to open at ten. At ten it was locked.

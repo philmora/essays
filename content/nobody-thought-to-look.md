@@ -3,12 +3,12 @@ slug: nobody-thought-to-look
 title: "Nobody Thought <em>to Look.</em>"
 title_plain: "Nobody Thought to Look."
 dek: "Each bill looked fine. The stack didn’t."
-date: 2026-12-04
+date: 2026-11-30
 reading_time: 4
 hero_image: https://cdn.jsdelivr.net/gh/philmora/essays@main/images/heroes/nobody-thought-to-look.jpg
 tags: [healthcare, ai-agents]
 published: true
-order: 24
+order: 27
 ---
 
 There’s something odd about this stack of bills, and you can’t see it in any one of them.

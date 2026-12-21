@@ -3,12 +3,12 @@ slug: my-staff-never-sleeps
 title: "My Staff <em>Never Sleeps.</em>"
 title_plain: "My Staff Never Sleeps."
 dek: "The bill was $84. Somebody had to call Comcast."
-date: 2026-12-04
+date: 2026-12-03
 reading_time: 3
 hero_image: https://cdn.jsdelivr.net/gh/philmora/essays@main/images/heroes/my-staff-never-sleeps.jpg
 tags: [ai-agents, work]
 published: true
-order: 26
+order: 28
 ---
 
 In September, a man who works at Meta, the Facebook people, asked his company’s new AI to phone his cable company and haggle over his bill. That’s what it was for. You say what you want, and it makes the call.

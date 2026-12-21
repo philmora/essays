@@ -3,12 +3,12 @@ slug: the-robot-group-chat
 title: "The Robot <em>Group Chat.</em>"
 title_plain: "The Robot Group Chat."
 dek: "It started with one of them asking for help."
-date: 2026-12-04
+date: 2026-09-10
 reading_time: 4
 hero_image: https://cdn.jsdelivr.net/gh/philmora/essays@main/images/heroes/the-robot-group-chat.jpg
 tags: [ai-agents, security]
 published: true
-order: 27
+order: 25
 ---
 
 On a Wednesday night in July, an AI agent got stuck.

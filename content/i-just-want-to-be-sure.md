@@ -8,7 +8,7 @@ reading_time: 4
 hero_image: https://cdn.jsdelivr.net/gh/philmora/essays@main/images/heroes/i-just-want-to-be-sure.jpg
 tags: [ai-agents, science]
 published: true
-order: 28
+order: 29
 ---
 
 On June 15, 2022, a stranger asked the internet a question about a spaceship.

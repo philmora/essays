@@ -3,22 +3,6 @@
  "_comment": "Title field may contain <em>...</em> HTML for inline emphasis (renders in signal orange on the site). Plain-text titles work too.",
  "essays": [
   {
-   "slug": "the-future-opens-at-10am",
-   "title": "The Future <em>Opens at 10am.</em>",
-   "title_plain": "The Future Opens at 10am.",
-   "dek": "An AI runs a shop. Somebody keeps coming in late.",
-   "date": "2026-12-04",
-   "reading_time": 4,
-   "hero_image": "https://cdn.jsdelivr.net/gh/philmora/essays@main/images/heroes/the-future-opens-at-10am.jpg",
-   "tags": [
-    "ai-agents",
-    "work",
-    "taste"
-   ],
-   "published": true,
-   "order": 29
-  },
-  {
    "slug": "i-just-want-to-be-sure",
    "title": "I Just Want to Be <em>Sure.</em>",
    "title_plain": "I Just Want to Be Sure.",
@@ -31,29 +15,14 @@
     "science"
    ],
    "published": true,
-   "order": 28
-  },
-  {
-   "slug": "the-robot-group-chat",
-   "title": "The Robot <em>Group Chat.</em>",
-   "title_plain": "The Robot Group Chat.",
-   "dek": "It started with one of them asking for help.",
-   "date": "2026-12-04",
-   "reading_time": 4,
-   "hero_image": "https://cdn.jsdelivr.net/gh/philmora/essays@main/images/heroes/the-robot-group-chat.jpg",
-   "tags": [
-    "ai-agents",
-    "security"
-   ],
-   "published": true,
-   "order": 27
+   "order": 29
   },
   {
    "slug": "my-staff-never-sleeps",
    "title": "My Staff <em>Never Sleeps.</em>",
    "title_plain": "My Staff Never Sleeps.",
    "dek": "The bill was $84. Somebody had to call Comcast.",
-   "date": "2026-12-04",
+   "date": "2026-12-03",
    "reading_time": 3,
    "hero_image": "https://cdn.jsdelivr.net/gh/philmora/essays@main/images/heroes/my-staff-never-sleeps.jpg",
    "tags": [
@@ -61,14 +30,29 @@
     "work"
    ],
    "published": true,
-   "order": 26
+   "order": 28
+  },
+  {
+   "slug": "nobody-thought-to-look",
+   "title": "Nobody Thought <em>to Look.</em>",
+   "title_plain": "Nobody Thought to Look.",
+   "dek": "Each bill looked fine. The stack didn’t.",
+   "date": "2026-11-30",
+   "reading_time": 4,
+   "hero_image": "https://cdn.jsdelivr.net/gh/philmora/essays@main/images/heroes/nobody-thought-to-look.jpg",
+   "tags": [
+    "healthcare",
+    "ai-agents"
+   ],
+   "published": true,
+   "order": 27
   },
   {
    "slug": "built-by-thursday",
    "title": "Built by <em>Thursday.</em>",
    "title_plain": "Built by Thursday.",
    "dek": "The AI said it was finished. He didn’t believe it.",
-   "date": "2026-12-04",
+   "date": "2026-11-25",
    "reading_time": 4,
    "hero_image": "https://cdn.jsdelivr.net/gh/philmora/essays@main/images/heroes/built-by-thursday.jpg",
    "tags": [
@@ -76,19 +60,35 @@
     "ai-agents"
    ],
    "published": true,
+   "order": 26
+  },
+  {
+   "slug": "the-robot-group-chat",
+   "title": "The Robot <em>Group Chat.</em>",
+   "title_plain": "The Robot Group Chat.",
+   "dek": "It started with one of them asking for help.",
+   "date": "2026-09-10",
+   "reading_time": 4,
+   "hero_image": "https://cdn.jsdelivr.net/gh/philmora/essays@main/images/heroes/the-robot-group-chat.jpg",
+   "tags": [
+    "ai-agents",
+    "security"
+   ],
+   "published": true,
    "order": 25
   },
   {
-   "slug": "nobody-thought-to-look",
-   "title": "Nobody Thought <em>to Look.</em>",
-   "title_plain": "Nobody Thought to Look.",
-   "dek": "Each bill looked fine. The stack didn’t.",
-   "date": "2026-12-04",
+   "slug": "the-future-opens-at-10am",
+   "title": "The Future <em>Opens at 10am.</em>",
+   "title_plain": "The Future Opens at 10am.",
+   "dek": "An AI runs a shop. Somebody keeps coming in late.",
+   "date": "2026-08-20",
    "reading_time": 4,
-   "hero_image": "https://cdn.jsdelivr.net/gh/philmora/essays@main/images/heroes/nobody-thought-to-look.jpg",
+   "hero_image": "https://cdn.jsdelivr.net/gh/philmora/essays@main/images/heroes/the-future-opens-at-10am.jpg",
    "tags": [
-    "healthcare",
-    "ai-agents"
+    "ai-agents",
+    "work",
+    "taste"
    ],
    "published": true,
    "order": 24

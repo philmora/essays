@@ -5,26 +5,12 @@
   <link href="https://philmora.com/feed.xml" rel="self" />
   <link href="https://philmora.com" />
   <id>https://philmora.com/</id>
-  <updated>2026-12-04T22:21:55Z</updated>
+  <updated>2026-12-21T12:00:00Z</updated>
   <author>
     <name>Phil Mora</name>
     <email>hi@philmora.com</email>
   </author>
   <rights>CC BY 4.0 — Phil Mora</rights>
-  <entry>
-    <title>The Future Opens at 10am.</title>
-    <link href="https://philmora.com/essays/the-future-opens-at-10am" rel="alternate" />
-    <id>https://philmora.com/essays/the-future-opens-at-10am</id>
-    <published>2026-12-04T12:00:00Z</published>
-    <updated>2026-12-04T12:00:00Z</updated>
-    <summary>An AI runs a shop. Somebody keeps coming in late.</summary>
-    <author>
-      <name>Phil Mora</name>
-      <email>hi@philmora.com</email>
-    </author>
-    <category term="ai-agents" />
-    <rights>CC BY 4.0</rights>
-  </entry>
   <entry>
     <title>I Just Want to Be Sure.</title>
     <link href="https://philmora.com/essays/i-just-want-to-be-sure" rel="alternate" />
@@ -40,25 +26,11 @@
     <rights>CC BY 4.0</rights>
   </entry>
   <entry>
-    <title>The Robot Group Chat.</title>
-    <link href="https://philmora.com/essays/the-robot-group-chat" rel="alternate" />
-    <id>https://philmora.com/essays/the-robot-group-chat</id>
-    <published>2026-12-04T12:00:00Z</published>
-    <updated>2026-12-04T12:00:00Z</updated>
-    <summary>It started with one of them asking for help.</summary>
-    <author>
-      <name>Phil Mora</name>
-      <email>hi@philmora.com</email>
-    </author>
-    <category term="ai-agents" />
-    <rights>CC BY 4.0</rights>
-  </entry>
-  <entry>
     <title>My Staff Never Sleeps.</title>
     <link href="https://philmora.com/essays/my-staff-never-sleeps" rel="alternate" />
     <id>https://philmora.com/essays/my-staff-never-sleeps</id>
-    <published>2026-12-04T12:00:00Z</published>
-    <updated>2026-12-04T12:00:00Z</updated>
+    <published>2026-12-03T12:00:00Z</published>
+    <updated>2026-12-03T12:00:00Z</updated>
     <summary>The bill was $84. Somebody had to call Comcast.</summary>
     <author>
       <name>Phil Mora</name>
@@ -68,11 +40,25 @@
     <rights>CC BY 4.0</rights>
   </entry>
   <entry>
+    <title>Nobody Thought to Look.</title>
+    <link href="https://philmora.com/essays/nobody-thought-to-look" rel="alternate" />
+    <id>https://philmora.com/essays/nobody-thought-to-look</id>
+    <published>2026-11-30T12:00:00Z</published>
+    <updated>2026-11-30T12:00:00Z</updated>
+    <summary>Each bill looked fine. The stack didn’t.</summary>
+    <author>
+      <name>Phil Mora</name>
+      <email>hi@philmora.com</email>
+    </author>
+    <category term="healthcare" />
+    <rights>CC BY 4.0</rights>
+  </entry>
+  <entry>
     <title>Built by Thursday.</title>
     <link href="https://philmora.com/essays/built-by-thursday" rel="alternate" />
     <id>https://philmora.com/essays/built-by-thursday</id>
-    <published>2026-12-04T12:00:00Z</published>
-    <updated>2026-12-04T12:00:00Z</updated>
+    <published>2026-11-25T12:00:00Z</published>
+    <updated>2026-11-25T12:00:00Z</updated>
     <summary>The AI said it was finished. He didn’t believe it.</summary>
     <author>
       <name>Phil Mora</name>
@@ -82,17 +68,31 @@
     <rights>CC BY 4.0</rights>
   </entry>
   <entry>
-    <title>Nobody Thought to Look.</title>
-    <link href="https://philmora.com/essays/nobody-thought-to-look" rel="alternate" />
-    <id>https://philmora.com/essays/nobody-thought-to-look</id>
-    <published>2026-12-04T12:00:00Z</published>
-    <updated>2026-12-04T12:00:00Z</updated>
-    <summary>Each bill looked fine. The stack didn’t.</summary>
+    <title>The Robot Group Chat.</title>
+    <link href="https://philmora.com/essays/the-robot-group-chat" rel="alternate" />
+    <id>https://philmora.com/essays/the-robot-group-chat</id>
+    <published>2026-09-10T12:00:00Z</published>
+    <updated>2026-09-10T12:00:00Z</updated>
+    <summary>It started with one of them asking for help.</summary>
     <author>
       <name>Phil Mora</name>
       <email>hi@philmora.com</email>
     </author>
-    <category term="healthcare" />
+    <category term="ai-agents" />
+    <rights>CC BY 4.0</rights>
+  </entry>
+  <entry>
+    <title>The Future Opens at 10am.</title>
+    <link href="https://philmora.com/essays/the-future-opens-at-10am" rel="alternate" />
+    <id>https://philmora.com/essays/the-future-opens-at-10am</id>
+    <published>2026-08-20T12:00:00Z</published>
+    <updated>2026-08-20T12:00:00Z</updated>
+    <summary>An AI runs a shop. Somebody keeps coming in late.</summary>
+    <author>
+      <name>Phil Mora</name>
+      <email>hi@philmora.com</email>
+    </author>
+    <category term="ai-agents" />
     <rights>CC BY 4.0</rights>
   </entry>
   <entry>

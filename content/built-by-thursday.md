@@ -3,12 +3,12 @@ slug: built-by-thursday
 title: "Built by <em>Thursday.</em>"
 title_plain: "Built by Thursday."
 dek: "The AI said it was finished. He didn’t believe it."
-date: 2026-12-04
+date: 2026-11-25
 reading_time: 4
 hero_image: https://cdn.jsdelivr.net/gh/philmora/essays@main/images/heroes/built-by-thursday.jpg
 tags: [builders, ai-agents]
 published: true
-order: 25
+order: 26
 ---
 
 When Min Kim was 24, he moved to Korea on his own and made his uncle a promise. Before I turn thirty, he said, I’ll show you the home I bought in Seoul.
