@@ -5,12 +5,27 @@
   <link href="https://philmora.com/feed.xml" rel="self" />
   <link href="https://philmora.com" />
   <id>https://philmora.com/</id>
-  <updated>2026-12-21T12:00:00Z</updated>
+  <updated>2026-12-26T12:00:00Z</updated>
   <author>
     <name>Phil Mora</name>
     <email>hi@philmora.com</email>
   </author>
   <rights>CC BY 4.0 — Phil Mora</rights>
+  <entry>
+    <title>Same Slop, Higher Bar.</title>
+    <link href="https://philmora.com/essays/same-slop-higher-bar" rel="alternate" />
+    <id>https://philmora.com/essays/same-slop-higher-bar</id>
+    <published>2026-12-26T12:00:00Z</published>
+    <updated>2026-12-26T12:00:00Z</updated>
+    <summary>I make a vlog now. It comes with a coach.</summary>
+    <author>
+      <name>Phil Mora</name>
+      <email>hi@philmora.com</email>
+    </author>
+    <category term="ai-agents" />
+    <category term="shipping" />
+    <rights>Words CC BY 4.0. Film all rights reserved.</rights>
+  </entry>
   <entry>
     <title>I Just Want to Be Sure.</title>
     <link href="https://philmora.com/essays/i-just-want-to-be-sure" rel="alternate" />

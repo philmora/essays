@@ -3,6 +3,21 @@
  "_comment": "Title field may contain <em>...</em> HTML for inline emphasis (renders in signal orange on the site). Plain-text titles work too.",
  "essays": [
   {
+   "slug": "same-slop-higher-bar",
+   "title": "Same Slop, <em>Higher Bar.</em>",
+   "title_plain": "Same Slop, Higher Bar.",
+   "dek": "I make a vlog now. It comes with a coach.",
+   "date": "2026-12-26",
+   "reading_time": 7,
+   "hero_image": "https://framerusercontent.com/images/Wnl5irEVX9iwGoAlA7dehrbqwcU.jpg",
+   "tags": [
+    "ai-agents",
+    "shipping"
+   ],
+   "published": true,
+   "order": 30
+  },
+  {
    "slug": "i-just-want-to-be-sure",
    "title": "I Just Want to Be <em>Sure.</em>",
    "title_plain": "I Just Want to Be Sure.",
